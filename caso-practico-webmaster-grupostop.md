@@ -10,7 +10,7 @@
 
 Antes de entrar en materia, quiero ser transparente sobre cómo he elaborado este documento, porque creo que esa transparencia es en sí misma relevante para el perfil que buscan.
 
-He utilizado IA como herramienta de apoyo para estructurar y redactar parte del contenido. Sin embargo, el punto de partida no fue pedirle a una IA que resolviera el caso: fue investigar GrupoStop. Revisé la web actual, analicé su presencia en buscadores, exploré cómo aparecen posicionadas sus clínicas en ciudades como Madrid, Barcelona o Valencia, identifiqué puntos de mejora evidentes en la experiencia de usuario, y contrasté la propuesta técnica con lo que realmente existe en el mercado de herramientas como Shopify, HubSpot o Flowww.
+He utilizado IA como herramienta de apoyo para estructurar y redactar parte del contenido. Sin embargo, el punto de partida no fue pedirle a una IA que resolviera el caso: fue investigar GrupoStop. Revisé la web actual, analicé su presencia en buscadores, exploré cómo aparecen posicionadas sus clínicas en ciudades como Madrid, Barcelona o Bilbao, identifiqué puntos de mejora evidentes en la experiencia de usuario, y contrasté la propuesta técnica con lo que realmente existe en el mercado de herramientas como Shopify, HubSpot o Flowww.
 
 A partir de ese análisis propio, usé la IA para acelerar la redacción y la estructuración de ideas, pero supervisando cada decisión: descartando lo que no encajaba con el negocio real de GrupoStop, editando lo que sonaba genérico, y añadiendo de primera mano los razonamientos que solo tienen sentido si has mirado de verdad cómo funciona una empresa de este sector.
 
